@@ -18,7 +18,7 @@ dev = [
     "flaky>=3.8.1",
     "litellm>=1.63.12",
     "mcp>=1.9.3",
-    "pytest>=8.3.5",
+    "pytest>=9.0.3",
     "python-dotenv>=1.0.0",
 ]
 
