@@ -19,7 +19,7 @@ dev = [
     "litellm>=1.63.12",
     "mcp>=1.9.3",
     "pytest>=8.3.5",
-    "python-dotenv>=1.0.0",
+    "python-dotenv>=1.2.2",
 ]
 
 [tool.pytest.ini_options]
